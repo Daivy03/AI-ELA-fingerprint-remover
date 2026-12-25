@@ -11,6 +11,8 @@ Simple program that circumvents the forensic checks of Error level analysis, met
 ## Forensic checks sites:
 https://fotoforensics.com
 </br>
+https://synthid.com/
+</br>
 <a href="https://29a.ch/photo-forensics/#forensic-magnifier">https://29a.ch/photo-forensics</a>
 </br>
 http://imageedited.com/ | ✯ Detail report
